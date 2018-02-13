@@ -1,0 +1,1 @@
+Welche Rollen braucht es für eine Open Source Lösung? Welche Aufgaben nehmen sie wahr und wieviele Stellenprozente werden dafür benötigt?
