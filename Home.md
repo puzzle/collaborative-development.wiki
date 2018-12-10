@@ -7,9 +7,9 @@ Here you will find all information on collaborative development including our th
 ### Basic benefits
 1. Onboarding, Bootcamp, Introduction, (APPUiO as platform incl CI/CD, RoR, hitobito)
 As member of the Puzzle Partner Program you'll get a dedicated onboarding on application-, technology and platform level.
-1.1 Application
+* Application
 Get an introduction on the application business logic, features & roadmap
-1.2 Technology
+* Technology
 Get an introduction on the software architecture, technology used, 
 2. Product- & releasemanagement
 * Support, troubleshooting
