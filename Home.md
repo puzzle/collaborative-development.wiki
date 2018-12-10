@@ -4,7 +4,7 @@ Here you will find all information on collaborative development including our th
 
 ## General Partner Program for OpenSource Solutions
 
-# Basic benefits
+### Basic benefits
 * Onboarding, Bootcamp, Introduction, Schulung (APPUiO as platform incl CI/CD, RoR, hitobito)
 * Product- & releasemanagement
 * Support, troubleshooting
