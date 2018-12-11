@@ -10,19 +10,20 @@ As a member of the Puzzle Partner Program you'll get a dedicated on-boarding on 
 **Application**
 Get an introduction on the application's business logic, features & roadmap. Puzzle's open source solutions: Time, hitobito, cryptopus, APPUiO<p>
 **Technology**
-As creator of the software Puzzle has a profound knowledge you can benefit from. Get an introduction on the software architecture, technology used, recommended continuous delivery & deployment pipeline and a lot more.  You'll get expertise in OpenShift/APPUiO, CI/CD, Ruby on Rails development, Cloud-Native development, testing,...
+As creator of the software Puzzle has a profound knowledge you can benefit from. Get an introduction on the software architecture, technology used, recommended continuous delivery & deployment pipeline and a lot more.  You'll get expertise in OpenShift/APPUiO, CI/CD, Ruby on Rails development, Cloud-Native development, testing,...<p>
 **2. Product- & release-management**
-* The life-cycle of the software is maintained by Puzzle and it's not tied to specific version.  
-**3 Support, troubleshooting**
-* Get answers quickly on your support cases. Best effort support is guaranteed. Ticketing process with GitHub.
-**4 Marketing material**
-* Get appropriate marketing material for internal or external sales process. Access marketing resources.
-**5 Sales, sales support**<p>
-Gain advantage of Puzzle's sales expertise on the specific solution. Get Sales support, Pre-Sales support & consulting support. Access sales resources.
+* The life-cycle of the software is maintained by Puzzle and it's not tied to specific version.<p>
+**3. Support, troubleshooting**<p>
+* Get answers quickly on your support cases. Call or email support with our experts. Access live chat with solutions engineers. Best effort support is guaranteed. Transparent ticketing process on GitHub.<p>
+**4. Marketing material**
+* Get appropriate marketing material for internal or external sales process. Access marketing resources.<p>
+**5. Sales, sales support**<p>
+Gain advantage of Puzzle's sales expertise on the specific solution. Get Sales support, Pre-Sales support & consulting support. Access sales resources.<p>
 
-**6 Community-management**
+**6. Community-management**
 Puzzle manages and handles the solution's community, organize meet-ups, 
+<p>
 
-**7 Communication**
+**7. Communication**
 
-**8 Collaborative development**
+**8. Collaborative development**
