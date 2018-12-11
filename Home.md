@@ -32,6 +32,8 @@ Puzzle manages and handles the solution's community, organize meet-ups.
 <p>
 
 **7. Communication**<p>
-
+Communication with customers, partner is organized by Puzzle and can be triggered by the partner network.
 
 **8. Collaborative development**<p>
+The partner-network determines and finances the further development of the software solution through the partner subscription. An certain amount is reserved for small features development, change requests & all services covering the basic benefits of the partner program. In order to finance larger extensions together, the requirements should be discussed and planned at an early stage in the partner meetings/roadmap plannings.
+
