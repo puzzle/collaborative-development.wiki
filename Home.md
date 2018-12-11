@@ -12,7 +12,8 @@ Get an introduction on the application's business logic, features & roadmap. Puz
 **Technology**<p>
 As creator of the software Puzzle has a profound knowledge you can benefit from. Get an introduction on the software architecture, technology used, recommended continuous delivery & deployment pipeline and a lot more.  You'll get expertise in OpenShift/APPUiO, CI/CD, Ruby on Rails development, Cloud-Native development, testing,...<p>
 **2. Product- & release-management**<p>
-The life-cycle of the software is maintained by Puzzle and it's not tied to specific version.<p>
+Product- & release management is handled by Puzzle. Trough collaborative product development every partner can actively participate in features creations & prioritization. The life-cycle of the software is maintained by Puzzle and it's not tied to specific version. 
+<p>
 **3. Support, troubleshooting**<p>
 Get answers quickly on your support cases. Call or email support with our experts. Access live chat with solutions engineers. Best effort support is guaranteed. Transparent ticketing process on GitHub.<p>
 **4. Marketing material**<p>
