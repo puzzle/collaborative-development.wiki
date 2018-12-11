@@ -10,11 +10,11 @@ As a member of the Puzzle Partner Program you'll get a dedicated on-boarding on 
 **Application**<p>
 Get an introduction on the application's business logic, features & roadmap. Puzzle's open source solutions: Time, hitobito, cryptopus, APPUiO<p>
 **Technology**<p>
-As solution creator Puzzle has a profound knowledge you can benefit from. Get an introduction on the software architecture, technology language & frameworks used, testing & quality assurance applied.
-<p>
-**Platform**<p>
-As platform expert Puzzle introduces the platform technology used, recommends continuous delivery & deployment pipeline, monitoring solutions and a lot more.  You'll get expertise in OpenShift/APPUiO, CI/CD, Ruby on Rails development, Cloud-Native development, testing,...
-<p>
+As solution creator Puzzle has a profound knowledge you can benefit from. Get an introduction on the software architecture, technology language & frameworks used, testing & quality assurance applied.<p>
+
+**Platform** <p>
+As platform expert Puzzle introduces the platform technology used, recommends continuous delivery & deployment pipeline, monitoring solutions and a lot more.  You'll get expertise in OpenShift/APPUiO, CI/CD, Ruby on Rails development, Cloud-Native development, testing,...<p>
+
 **2. Product- & release-management**<p>
 Product- & release management is handled by Puzzle. Trough collaborative product development every partner can actively participate in features creations & prioritization. The life-cycle of the software is maintained by Puzzle and it's not tied to specific version. <p>
 
