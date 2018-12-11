@@ -7,12 +7,12 @@ Here you will find all information on collaborative development including our th
 ### Basic benefits
 **1. Onboarding**<p>
 As a member of the Puzzle Partner Program you'll get a dedicated on-boarding on application-, technology- and platform level.<p>
-**Application**<p>
+**Application introduction**<p>
 Get an introduction on the application's business logic, features & roadmap. Puzzle's open source solutions: Time, hitobito, cryptopus, APPUiO<p>
-**Technology**<p>
+**Technology introduction**<p>
 As solution creator Puzzle has a profound knowledge you can benefit from. Get an introduction on the software architecture, technology language & frameworks used, testing & quality assurance applied.<p>
 
-**Platform** <p>
+**Platform introduction** <p>
 As platform expert Puzzle introduces the platform technology used, recommends continuous delivery & deployment pipeline, monitoring solutions and a lot more.  You'll get expertise in OpenShift/APPUiO, CI/CD, Ruby on Rails development, Cloud-Native development, testing,...<p>
 
 **2. Product- & release-management**<p>
@@ -28,7 +28,7 @@ Get appropriate marketing material for internal or external sales process. Acces
 Gain advantage of Puzzle's sales expertise on the specific solution. Get Sales support, Pre-Sales support & consulting support. Access sales resources.<p>
 
 **6. Community-management** <p>
-Puzzle manages and handles the solution's community, organize meet-ups, 
+Puzzle manages and handles the solution's community, organize meet-ups.
 <p>
 
 **7. Communication**<p>
