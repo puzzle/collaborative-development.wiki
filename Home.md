@@ -16,8 +16,10 @@ Product- & release management is handled by Puzzle. Trough collaborative product
 <p>
 **3. Support, troubleshooting**<p>
 Get answers quickly on your support cases. Call or email support with our experts. Access live chat with solutions engineers. Best effort support is guaranteed. Transparent ticketing process on GitHub.<p>
+
 **4. Marketing material**<p>
 Get appropriate marketing material for internal or external sales process. Access marketing resources.<p>
+
 **5. Sales, sales support**<p>
 Gain advantage of Puzzle's sales expertise on the specific solution. Get Sales support, Pre-Sales support & consulting support. Access sales resources.<p>
 
